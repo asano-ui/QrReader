@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_light_gray">#ECEEED</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="lime_primary">#C6F806</color>
+    <color name="lime_dark">#9BC700</color>
+    <color name="charcoal_dark">#1E201D</color>
+    <color name="text_secondary">#686D67</color>
+    <color name="divider_gray">#E0E3E0</color>
+    <color name="slider_track_inactive">#D5D9D5</color>
+</resources>

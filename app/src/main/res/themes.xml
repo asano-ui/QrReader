@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QRReader" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/lime_primary</item>
+        <item name="colorPrimaryVariant">@color/lime_dark</item>
+        <item name="colorOnPrimary">@color/charcoal_dark</item>
+        <item name="android:statusBarColor">@color/bg_light_gray</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">@color/bg_light_gray</item>
+    </style>
+</resources>
