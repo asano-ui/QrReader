@@ -74,7 +74,7 @@ class PaymentNotificationService : NotificationListenerService(), TextToSpeech.O
             return
         }
 
-        val amountPattern = Pattern.compile("(?i)RM\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\.[0-9]{1,2})?|[0-9]+(?:\.[0-9]{1,2})?)")
+        val amountPattern = Pattern.compile("(?i)RM\\s*([0-9]{1,3}(?:,[0-9]{3})*(?:\\.[0-9]{1,2})?|[0-9]+(?:\\.[0-9]{1,2})?)")
         val matcher = amountPattern.matcher(fullContent)
 
         if (matcher.find()) {
@@ -86,7 +86,7 @@ class PaymentNotificationService : NotificationListenerService(), TextToSpeech.O
             lastProcessedTime = now
 
             // Ekstrak nombor rujukan jika ada (contoh: Reference No : QR60684652)
-            val refPattern = Pattern.compile("(?i)(?:Ref(?:erence)?\s*(?:No|ID)?\s*[:\-]?\s*)([A-Z0-9]+)")
+            val refPattern = Pattern.compile("(?i)(?:Ref(?:erence)?\\s*(?:No|ID)?\\s*[:\\-]?\\s*)([A-Z0-9]+)")
             val refMatcher = refPattern.matcher(fullContent)
             val refNo = if (refMatcher.find()) refMatcher.group(1) ?: "-" else "-"
 
